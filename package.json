@@ -1,0 +1,14 @@
+{
+  "name": "gemini-pure-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vc dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vercel": "^37.0.0"
+  }
+}
